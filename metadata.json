@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Synth",
+  "description": "A combined neon-styled Snake game and music player featuring AI-generated tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
